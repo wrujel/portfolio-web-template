@@ -72,18 +72,6 @@ beforeEach(() => {
   vi.spyOn(HTMLCanvasElement.prototype, "getContext").mockReturnValue(
     createFakeCanvasContext() as unknown as CanvasRenderingContext2D,
   );
-
-  // Framer Motion probes for the Web Animations API before falling back.
-  if (!Element.prototype.animate) {
-    Element.prototype.animate = vi.fn(() => ({
-      cancel: vi.fn(),
-      finish: vi.fn(),
-      pause: vi.fn(),
-      play: vi.fn(),
-      addEventListener: vi.fn(),
-      removeEventListener: vi.fn(),
-    })) as unknown as Element["animate"];
-  }
 });
 
 afterEach(() => {
