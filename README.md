@@ -95,21 +95,21 @@
 
 ### Prerequisites
 
-- Node.js 20.9+
-- npm
+- Node.js 24
+- pnpm 11
 
 ### Installation
 
 ```bash
 git clone https://github.com/wrujel/portfolio-web-template.git
 cd portfolio-web-template
-npm install
+pnpm install
 ```
 
 ### Running locally
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
@@ -117,19 +117,19 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 ### Build
 
 ```bash
-npm run build
+pnpm build
 ```
 
 Then serve the production build with:
 
 ```bash
-npm run start
+pnpm start
 ```
 
 ### Linting
 
 ```bash
-npm run lint
+pnpm lint
 ```
 
 ## Environment Variables
@@ -181,7 +181,6 @@ This project does not require any environment variables for basic usage.
 ├── eslint.config.mjs
 ├── next.config.js
 ├── postcss.config.js
-├── tailwind.config.ts
 ├── tsconfig.json
 └── package.json
 ```
